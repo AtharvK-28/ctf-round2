@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.key
+*.pem
+node_modules/
+.venv/
+# large challenge binaries/dumps: keep out of repo, keep scripts + notes
+challenges/**/*.zip
+challenges/**/*.7z
+challenges/**/*.iso
+challenges/**/*.pcap
